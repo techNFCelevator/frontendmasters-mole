@@ -1,0 +1,57 @@
+body {
+    background-image: url(background.png);
+    background-repeat: no-repeat;
+    cursor: url(cursor.png), default;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+}
+img {
+    position: relative;
+}
+img, main, nav {
+    max-height: 100%;
+    max-width: 100%;
+}
+main {
+    display: grid;
+    gap: 2vh;
+    grid-auto-rows: 15vh;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    justify-items: center;
+    margin: 0 auto;
+    max-width: 900px;
+    padding-top: 20px;
+    width: 90%;
+}
+nav {
+    padding: 4vh 0;
+    width: 100%;
+}
+nav img {
+    aspect-ratio: 8 / 1;
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    object-fit: none;
+    object-position: 0 0;
+}
+.hole {
+    aspect-ratio: 1;
+    background-color: black;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    overflow: visible;
+    place-self: center;
+    width: 15vh;
+}
+.hole:last-child {
+    grid-column: 2;
+}
+.hungry {
+    cursor: url(cursor-worm.png), pointer;
+}
